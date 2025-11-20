@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — Nessa Fit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="container">
+  <main style="max-width:600px;margin:36px auto">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <div class="form-group">
+        <label class="small">Email</label>
+        <input name="email" type="email" class="input" required />
+      </div>
+      <div class="form-group">
+        <label class="small">Password</label>
+        <input name="password" type="password" class="input" required />
+      </div>
+      <button class="btn" type="submit">Login</button>
+    </form>
+    <div id="result" class="small note"></div>
+    <p class="small" style="margin-top:14px">No account? <a href="signup.html">Create one</a></p>
+  </main>
+
+  <script src="store.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>
