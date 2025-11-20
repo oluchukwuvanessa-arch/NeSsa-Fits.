@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Nessa Fit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="container">
+  <main style="max-width:1100px;margin:36px auto">
+    <h1>Admin Dashboard</h1>
+    <p class="small">For demo only: enter the admin pass to view orders & reviews.</p>
+    <form id="adminAuth">
+      <div class="form-group">
+        <label class="small">Admin password</label>
+        <input name="pass" type="password" class="input" required />
+      </div>
+      <button class="btn" type="submit">Open Dashboard</button>
+    </form>
+
+    <div id="dashboard" style="display:none">
+      <section style="margin-top:18px">
+        <h2>Incoming Orders</h2>
+        <div id="ordersTable"></div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h2>Customer Reviews</h2>
+        <div id="reviewsList"></div>
+      </section>
+    </div>
+
+    <p style="margin-top:18px"><a href="index.html">Return to store</a></p>
+  </main>
+
+  <script src="store.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

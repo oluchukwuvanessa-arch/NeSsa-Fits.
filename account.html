@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Account — Nessa Fit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="container">
+  <main style="max-width:900px;margin:36px auto">
+    <h1>My Account</h1>
+    <div id="accountInfo" class="panel"></div>
+    <section style="margin-top:18px">
+      <h2>Your Orders</h2>
+      <div id="ordersList"></div>
+    </section>
+    <section style="margin-top:18px">
+      <h2>Track Order</h2>
+      <form id="trackForm">
+        <div style="display:flex;gap:8px;align-items:center">
+          <input name="number" class="input" placeholder="Order number (eg. ORD123456)" required />
+          <button class="btn" type="submit">Lookup</button>
+        </div>
+      </form>
+      <div id="trackResult" class="note small"></div>
+    </section>
+    <p style="margin-top:18px"><a href="index.html">Continue shopping</a> · <a href="#" id="signOutLink">Sign out</a></p>
+  </main>
+
+  <script src="store.js"></script>
+  <script src="account.js"></script>
+</body>
+</html>
